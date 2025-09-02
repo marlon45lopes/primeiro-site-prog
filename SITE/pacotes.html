@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+ <meta charset="utf-8">
+ <title>SVN - Soluções Financeiras — Início</title>
+ <style>
+ /* Geral */
+ body {
+ font-family: Arial, sans-serif;
+ margin: 10px;
+ background: #ffffff;
+ color: #004080;
+ }
+ h1, h2 {
+ text-align: center;
+ }
+ /* Tabela */
+ table {
+ width: 100%;
+ border-collapse: collapse;
+ margin-bottom: 20px;
+ }
+ th, td {
+ border: 1px solid #ccc;
+ padding: 8px;
+ text-align: left;
+ }
+ th {
+ background: #004080;
+ color: white;
+ }
+ tr:nth-child(even) {
+ background: #f0e6ff;
+ }
+ /* Links */
+ a {
+ color: #ffffff;
+ text-decoration: none;
+ }
+ a:hover {
+ text-decoration: underline;
+ }
+ /* Aside e indicadores */
+ aside {
+ border: 1px dashed #004080;
+ padding: 12px;
+ border-radius: 8px;
+ margin-top: 16px;
+ background: #f4f0ff;
+ }
+ meter, progress {
+ width: 100%;
+ height: 16px;
+ margin-top: 4px;
+ }
+ /* Header e navegação */
+ header {
+ background: #004080;
+ color: white;
+ padding: 12px 20px;
+ position: sticky;
+ top: 0;
+ z-index: 1000;
+ }
+ nav {
+ display: flex;
+ justify-content: space-between;
+ align-items: center;
+ }
+ nav .brand {
+ font-weight: bold;
+ font-size: 1.2em;
+ }
+ nav .menu a {
+ padding: 6px 12px;
+ margin-left: 10px;
+ border-radius: 8px;
+ }
+ nav .menu a[aria-current="page"] {
+ background: #004080;
+ }
+ /* Footer */
+ footer {
+ background: #004080;
+ color: white;
+ text-align: center;
+ padding: 12px 0;
+ margin-top: 30px;
+ font-size: 0.9em;
+ }
+ </style>
+</head>
+<body>
+ <header>
+ <div class="container">
+ <nav>
+ <div class="brand"> SVN - Soluções Financeiras</div> 🌞
+ <div class="menu">
+ <a href="index.html">Início</a>
+ <a href="pacotes.html" aria-current="page">Pacotes</a>
+ <a href="sobre.html">Sobre</a>
+ <a href="contato.html">Contato</a>
+ </div>
+ </nav>
+ </div>
+ </header>
+ <main class="container">
+ <h1>Pacotes disponíveis</h1>
+ <table>
+ <thead>
+ <tr>
+ <th>Valor</th>
+ <th>Parcelas</th>
+ <th>Valor Menssal das Parcelas</th>
+ <th>Preço Final</th>
+ <th>Contratar</th>
+ </tr>
+ </thead>
+ <tbody>
+ <tr>
+ <td>R$500,00</td>
+ <td><time datetime="P6D">5</time></td>
+ <td>R$ 120,00</td> ★
+ <td>R$ 600,00</td>
+ <td><a href="contato.html" target="_blank">Solicitar</a></td>
+ </tr>
+ <tr>
+ <td>R$1.000,00</td>
+ <td><time datetime="P7D">10</time></td>
+ <td>R$ 140,00</td>
+ <td>R$ 1.400,00</td>
+ <td><a href="contato.html" target="_blank">Solicitar</a></td>
+ </tr>
+ <tr>
+ <td>R$2.000,00</td>
+ <td><time datetime="P4D">10</time></td>
+ <td>R$ 250,00 </td>
+ <td>R$ 2.500,00</td>
+ <td><a href="contato.html" target="_blank">Solicitar</a></td>
+ </tr>
+ </tbody>
+ </table>
+ <aside>
+ <h2>Indicadores</h2>
+ <p>Disponibilidade: <meter min="0" max="100" value="75">75%</meter></p>
+ <p>Vagas preenchidas: <progress max="100" value="45">45%</progress></p>
+ </aside>
+ </main>
+ <footer>
+ &copy; SVN - Soluções Financeiras
+ </footer>
+</body>
+</html>
