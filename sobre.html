@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sol & Mar Turismo — Sobre</title>
+<meta name="description" content="Nossa história, missão e equipe.">
+<style>
+/* =========================
+Base
+========================= */
+body {
+ font-family: Arial, sans-serif;
+ background: linear-gradient(180deg, #ffffff, #ffffff);
+ color: #fff6e7;
+ line-height: 1.6;
+ margin: 0;
+ padding: 0;
+}
+/* =========================
+Header / Navegação
+========================= */
+header {
+ position: sticky;
+ top: 0;
+ background: #004080;
+ backdrop-filter: blur(6px);
+ border-bottom: 0px solid #004080;
+}
+.container {
+ max-width: 1100px;
+ margin: 0 auto;
+ padding: 16px;
+}
+nav {
+ display: flex;
+ justify-content: space-between;
+ align-items: center;
+ gap: 16px;
+}
+nav .brand {
+ font-weight: 800;
+ color: #ffffff;
+}
+nav .menu a {
+ text-decoration: none;
+ color: #fbfbfb;
+ padding: 8px 10px;
+ border-radius: 10px;
+ transition: background 0.3s, color 0.3s;
+}
+nav .menu a[aria-current="page"] {
+ background: #ffffff;
+ color: #004080;
+}
+nav .menu a:hover {
+ background: #004080#ffffff;
+ color: #ffffff;
+}
+/* =========================
+Main / Conteúdo
+========================= */
+main {
+ padding: 16px 0;
+}
+h1, h2 {
+ margin-bottom: 12px;
+ color: #ffffff;
+}
+article {
+ background: #004080;
+ border: 0px solid #004080;
+ border-radius: 16px;
+ padding: 16px;
+ margin-bottom: 16px;
+}
+dl {
+ display: grid;
+ grid-template-columns: max-content 1fr;
+ gap: 6px 16px;
+}
+dt {
+ font-weight: 700;
+ color: #ffffff;
+}
+address {
+ font-style: normal;
+}
+blockquote {
+ border-left: 4px solid #004080;
+ background: #ffffff;
+ padding: 8px 12px;
+ margin-top: 8px;
+ margin-bottom: 8px;
+ color: #004080;
+}
+/* =========================
+Footer
+========================= */
+footer {
+ border-top: 1px solid #004080;
+ margin-top: 24px;
+ padding-top: 8px;
+}
+.small {
+ font-size: 12px;
+ color: #ffffff;
+}
+</style>
+</head>
+<body>
+<header>
+ <div class="container">
+ <nav>
+ <div class="brand">Sol & Mar Turismo</div> 🌞
+ <div class="menu">
+ <a href="index.html">Início</a>
+ <a href="pacotes.html">Pacotes</a>
+ <a href="sobre.html" aria-current="page">Sobre</a>
+ <a href="contato.html">Contato</a>
+ </div>
+ </nav>
+ </div>
+</header>
+<main class="container">
+ <h1>Quem somos</h1>
+ <article>
+ <p>Somos uma empresa familiar fundada em <time datetime="2012-01-01">2012</time>, com foco em
+experiências personalizadas e parcerias locais</p>
+ <blockquote>
+ Nossa missão é colaborar financeiramente pessoas a lugares com responsabilidade
+ </blockquote>
+ </article>
+ <article aria-label="Equipe">
+ <h2>Equipe</h2>
+ <dl>
+ <dt>Direção</dt><dd>Bruno Cesar</dd>
+ <dt>Operações</dt><dd>Joao Victor</dd>
+ <dt>Atendimento</dt><dd>Alexandre Peixoto</dd>
+ </dl>
+ </article>
+ <article aria-label="Contato institucional">
+ <h2>Contato institucional</h2>
+ <address>
+ Av. Beira Mar, 1000 — Aracaju/SE<br>
+ atendimento@solmar.tur.br<br>
+ <small>Atendimento de <time datetime="09:00">09h</time> às <time
+datetime="18:00">18h</time>, seg–sex.</small>
+ </address>
+ </article>
+</main>
+<footer>
+ <div class="container small">
+ <p>&copy; SVN - Soluções Financeiras</p>
+ </div>
+</footer>
+</body>
+</html>
